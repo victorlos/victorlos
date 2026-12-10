@@ -93,9 +93,6 @@ A streaming pipeline that reads the public Server-Sent Events feed of every edit
 - Kafka Connect sink to **Snowflake**, with **dbt** staging models and fact marts
 - Infrastructure as code with **Terraform** and a local stack with **Docker Compose**
 
-### [usdt-brl-usd-weekend-predictability](https://github.com/victorlos/usdt-brl-usd-weekend-predicatbility)
-
-If USDT-BRL rises over the weekend, does USD-BRL also rise when markets open on Monday? An exploratory analysis of whether crypto stablecoin rates can predict the traditional FX market. *(work in progress)*
 
 ---
 
